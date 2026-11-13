@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/studebude/__init__.py
+src/studebude/matcher.py
+src/studebude/models.py
+src/studebude/sample_data.py
+src/studebude_matcher.egg-info/PKG-INFO
+src/studebude_matcher.egg-info/SOURCES.txt
+src/studebude_matcher.egg-info/dependency_links.txt
+src/studebude_matcher.egg-info/requires.txt
+src/studebude_matcher.egg-info/top_level.txt
+tests/test_matcher.py
